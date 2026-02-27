@@ -95,5 +95,5 @@ variable "proxmox_api_token_id" {
 
 variable "ipconfig0" {
   type      = string
-  sensitive = true
+  sensitive = false
 }
