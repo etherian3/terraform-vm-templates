@@ -98,5 +98,5 @@ resource "proxmox_vm_qemu" "worker-01" {
   agent = 1
 
   # request DHCP via cloud-init
-  ipconfig0 = "ip=192.168.1.52/24,gw=192.168.1.1"
+  ipconfig0 = var.ipconfig0
 }
