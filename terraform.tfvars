@@ -1,0 +1,5 @@
+proxmox_token_secret = "<proxmox_token_secret>"
+proxmox_api_url      = "https://<proxmox_ip>:8006/api2/json"
+proxmox_api_token_id = "root@pam!terraform"
+ci_user              = "<user>"
+ci_password          = "<password>"
